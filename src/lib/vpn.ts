@@ -24,7 +24,7 @@ export const urlDescarga = (a: { archivo: string }) => `/admin/vpn/descargas/${a
 // Apps en PRUEBA (no son VenusTech Shield): se descargan igual, solo desde el panel.
 // Para quitar una prueba: borrarla de aquí y su archivo de DATA_DIR/descargas.
 export const APPS_PRUEBA = {
-  omega: { nombre: 'Omega · asistente de voz', detalle: 'Android 8 o superior · v1.3.0', archivo: 'Omega-1.3.0-release.apk', tipo: 'application/vnd.android.package-archive' },
+  omega: { nombre: 'Omega · asistente de voz', detalle: 'Android 8 o superior · v1.3.2', archivo: 'Omega-1.3.2-release.apk', tipo: 'application/vnd.android.package-archive' },
 } as const;
 
 // ---------- IPs y acceso al VPS ----------

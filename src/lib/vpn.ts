@@ -21,6 +21,12 @@ export const APPS = {
 } as const;
 export const urlDescarga = (a: { archivo: string }) => `/admin/vpn/descargas/${a.archivo}`;
 
+// Apps en PRUEBA (no son VenusTech Shield): se descargan igual, solo desde el panel.
+// Para quitar una prueba: borrarla de aquí y su archivo de DATA_DIR/descargas.
+export const APPS_PRUEBA = {
+  omega: { nombre: 'Omega · asistente de voz', detalle: 'Android 8 o superior · v1.0.1', archivo: 'Omega-1.0.1-release.apk', tipo: 'application/vnd.android.package-archive' },
+} as const;
+
 // ---------- IPs y acceso al VPS ----------
 // Red del VPN: 10.8.0.0/16. Las IPs 10.8.255.1–10.8.255.30 (10.8.255.0/27) son las únicas
 // que el firewall del VPN (hooks de wg-easy, cadena VT_GUARD) deja llegar a TODO el VPS
